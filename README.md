@@ -1,5 +1,7 @@
 This GitHub page is for IntoImaging research group (https://sites.utu.fi/intoimaging/). Here we have collected codes related to our research. We typically have a separate repository for each scientific publication and our main programming language is Python. The authors of the codes include
 
 Maria Jaakkola, MKJaakkola, https://github.com/MKJaakkola
+
 Riku Klén, rklen, https://github.com/rklen
+
 Oona Rainio, oonar, https://github.com/oonar
