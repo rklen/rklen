@@ -7,6 +7,8 @@ Maria Jaakkola, MKJaakkola, https://github.com/MKJaakkola
 
 Riku Klén, rklen, https://github.com/rklen
 
+Ayse Kosal Bulbul, https://github.com/aysedata
+
 Oona Rainio, oonar, https://github.com/oonar
 
 Abu Bakar Shoukat, AbuBakarShoukat1205, https://github.com/abubakarshoukat121
